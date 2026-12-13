@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Aurelia Agrivina CV</title>
+<meta name="claude:search" content="CV dua bahasa (Indonesia dan Inggris) milik Aurelia Agrivina, guru bahasa Inggris dan penerjemah, bertema pixel dan papan tulis kelas. Karakter guru berhijab dan murid SD, SMP, SMA berlari, membaca, dan berbicara di bawah layar. Bagian: profil, pengalaman, pendidikan, sertifikat, hard skill, soft skill.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#cfe0f7;--mid:#eef3fb;--bg2:#f7ecd2;--card:rgba(255,255,255,.95);--ink:#14213d;--accent:#b7791f;--accent2:#1e3a8a;--ground:#6fbf4a;--dirt:#8a5a3b;--muted:#4a5670;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#0b1230;--mid:#1a1c4a;--bg2:#2a1f4d;--card:rgba(30,37,64,.95);--ink:#eef2ff;--accent:#fbbf24;--accent2:#93c5fd;--ground:#3f8a3a;--dirt:#4f3322;--muted:#aab4d4;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Press Start 2P",ui-monospace,Menlo,monospace;font-size:11px;line-height:1.9;padding-bottom:180px;background:linear-gradient(180deg,var(--s1,#8fd0ff),var(--s2,#ffe8b8)) fixed}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.55) 1.5px,transparent 1.5px);background-size:46px 46px;opacity:.35}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:24px 16px}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:34px 0 24px}
+nav a{color:var(--ink);text-decoration:none;background:var(--card);border:3px solid var(--ink);padding:8px 10px;font-size:9px;box-shadow:4px 4px 0 var(--ink)}
+nav a:hover{background:var(--accent);color:#14213d}
+.board{background:linear-gradient(#2f5d46,#244a38);color:#f4f1e6;border:8px solid #8a5a3b;box-shadow:8px 8px 0 var(--ink);text-align:center;padding:30px 14px;position:relative;min-height:250px}
+.board h1{font-size:clamp(17px,5vw,32px);line-height:1.4;margin:12px 0 6px}
+.board p{margin:0}.sub{color:#d8e8c8}
+.chalk{position:absolute;font-size:9px;color:#cfe3c0;opacity:.8}
+.tag{display:inline-block;background:#e0a526;color:#14213d;padding:6px 10px;border:3px solid #f4f1e6}
+.blink{animation:b 1s steps(2) infinite;margin-top:12px!important}@keyframes b{50%{opacity:0}}
+.avatar{width:96px;height:104px;margin:0 auto 10px;border:4px solid #f4f1e6;background:#e9f2dd;display:grid;place-items:center}
+.cv{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:780px){.cv{grid-template-columns:1fr}}
+section{background:var(--card);border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:18px;margin:0 0 24px}
+h2{font-size:12px;margin:0 0 14px;color:var(--accent2);border-bottom:4px solid var(--accent);padding-bottom:8px}
+h2::before{content:"▶ ";color:var(--accent)}
+h3{font-size:10px;margin:14px 0 8px;color:var(--accent)}
+p{margin:0 0 8px}.muted{color:var(--muted)}
+.skill{margin:10px 0;font-size:9px}
+.bar{height:14px;border:3px solid var(--ink);background:var(--mid);margin-top:4px}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--accent2) 0 10px,var(--accent) 10px 20px);width:0;transition:width 1.2s steps(12)}
+a{color:var(--accent2);word-break:break-all}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:3px solid var(--ink);padding:4px 7px;font-size:9px;background:var(--mid)}
+.item{border-left:6px solid var(--accent);padding-left:12px;margin:14px 0}
+.item b{color:var(--accent2)}
+.tg{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));font:inherit;font-size:10px;padding:8px;background:var(--card);color:var(--ink);border:3px solid var(--ink);cursor:pointer;z-index:5}
+#lang{right:10px}
+#world{position:fixed;left:0;right:0;bottom:0;height:140px;pointer-events:none;z-index:4}
+#ground{position:absolute;left:0;right:0;bottom:0;height:34px;background:linear-gradient(var(--ground) 0 10px,var(--dirt) 10px);border-top:4px solid var(--ink)}
+#world canvas{position:absolute;bottom:34px;left:0;image-rendering:pixelated;will-change:transform}
+#bubble{position:absolute;bottom:130px;font-size:9px;background:var(--card);border:3px solid var(--ink);padding:5px 7px;white-space:nowrap;display:none}
+#tap{position:fixed;inset:auto 0 0 0;height:160px;z-index:3}
+.hint,footer{display:block;width:fit-content;max-width:100%;margin:14px auto;text-align:center;font-size:9px;color:var(--muted);background:var(--card);border:3px solid var(--ink);padding:6px 10px}
+.sky{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.cloud{position:absolute;width:12px;height:12px;background:#fff;opacity:var(--cop,.85);box-shadow:12px 0 #fff,24px 0 #fff,36px 0 #fff,48px 0 #fff,12px -12px #fff,24px -12px #fff,36px -12px #fff,24px -24px #fff;animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-120px)}to{transform:translateX(calc(100vw + 120px))}}
+.fl{position:absolute;image-rendering:pixelated;animation:flo var(--d,6s) ease-in-out var(--dl,0s) infinite alternate}
+@keyframes flo{from{transform:translateY(0) rotate(var(--r0,-8deg))}to{transform:translateY(-22px) rotate(var(--r1,8deg))}}
+.board .fl{z-index:2}
+#sun,#moon{position:absolute;width:48px;height:48px;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
+#sun{background:#ffd23f;box-shadow:inset -8px -8px 0 #f5a623}#moon{background:#f4f1e6;box-shadow:inset -10px -6px 0 #cfc9b8;display:none}
+#stars{position:absolute;inset:0;opacity:0;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 90px 140px,#fff,transparent),radial-gradient(2px 2px at 160px 70px,#ffe9a8,transparent),radial-gradient(2px 2px at 120px 20px,#fff,transparent);background-size:200px 200px}
+@media (prefers-reduced-motion:reduce){.blink,.fl,.cloud{animation:none}}
+</style>
+</head>
+<body>
+<div class="sky" id="sky"></div>
+<button class="tg" id="lang" aria-label="Language">EN</button>
+<main>
+<header class="board" id="bd">
+<span class="chalk" style="left:10px;top:8px">Grammar</span><span class="chalk" style="right:10px;top:8px">Vocabulary</span>
+<span class="chalk" style="left:10px;bottom:8px">Speaking</span><span class="chalk" style="right:10px;bottom:8px">Writing</span>
+<div class="avatar"><canvas id="face" width="12" height="14" style="width:72px;height:84px;image-rendering:pixelated"></canvas></div>
+<span class="tag">TEACHER · PLAYER 1</span>
+<h1>AURELIA AGRIVINA</h1>
+<p class="sub" data-t="role"></p>
+<p class="blink" data-t="hello"></p>
+</header>
+<nav><a href="#profil" data-t="n1"></a><a href="#exp" data-t="n2"></a><a href="#proj" data-t="n6"></a><a href="#edu" data-t="n3"></a><a href="#cert" data-t="n4"></a><a href="#skill" data-t="n5"></a><a href="#int" data-t="n7"></a></nav>
+
+<div class="cv">
+<div>
+<section id="profil"><h2 data-t="n1"></h2>
+<p data-t="about"></p><p class="muted" data-t="info"></p>
+<h3 data-t="contact"></h3>
+<p>Email: <a href="mailto:agrivinaaurelia@gmail.com">agrivinaaurelia@gmail.com</a></p>
+<p>WhatsApp: <a href="https://wa.me/6283877673483" target="_blank" rel="noopener">+62-838-7767-3483</a></p>
+<p>LinkedIn: <a href="https://linkedin.com/in/aurelia-agrivina-67899339b" target="_blank" rel="noopener">linkedin.com/in/aurelia-agrivina-67899339b</a></p>
+<p class="muted">Salimpaung, Lawang Mandahiling, Batusangkar, Indonesia</p></section>
+<section id="skill"><h2 data-t="n5"></h2>
+<h3>HARD SKILL</h3>
+<div class="item"><b data-t="hk1t"></b><p data-t="hk1p"></p></div>
+<div class="item"><b data-t="hk2t"></b><p data-t="hk2p"></p></div>
+<div class="item"><b data-t="hk3t"></b><p data-t="hk3p"></p></div>
+<h3>SOFT SKILL</h3>
+<div class="chips"><span data-t="s1"></span><span data-t="s2"></span><span data-t="s3"></span><span data-t="s4"></span></div></section>
+<section id="int"><h2 data-t="n7"></h2>
+<div class="item"><b data-t="i1t"></b><p data-t="i1p"></p></div>
+<div class="item"><b data-t="i2t"></b><p data-t="i2p"></p></div>
+<div class="item"><b data-t="i3t"></b><p data-t="i3p"></p></div></section>
+</div>
+<div>
+<section id="exp"><h2 data-t="n2"></h2>
+<div class="item"><b data-t="e1t"></b><br><span class="muted" data-t="e1d"></span><p data-t="e1a"></p><p data-t="e1b"></p></div>
+<div class="item"><b data-t="e2t"></b><br><span class="muted">2020 – 2025</span><p data-t="e2p"></p></div>
+<div class="item"><b data-t="e3t"></b><p data-t="e3p"></p></div></section>
+<section id="proj"><h2 data-t="n6"></h2>
+<div class="item"><b data-t="p1t"></b><p data-t="p1p"></p></div></section>
+<section id="edu"><h2 data-t="n3"></h2>
+<div class="item"><b data-t="d1t"></b><br><span class="muted" data-t="d1d"></span><p data-t="d1p"></p></div>
+<div class="item"><b data-t="d2t"></b><br><span class="muted" data-t="d2d"></span></div>
+<div class="item"><b data-t="d3t"></b><br><span class="muted" data-t="d3d"></span></div>
+<div class="item"><b data-t="d4t"></b><br><span class="muted" data-t="d4d"></span></div></section>
+<section id="cert"><h2 data-t="n4"></h2>
+<div class="item"><b data-t="c1t"></b><br><span class="muted" data-t="c1d"></span></div>
+<div class="item"><b data-t="c2t"></b><br><span class="muted" data-t="c2d"></span><p data-t="c2p"></p></div></section>
+</div>
+</div>
+<p class="hint" data-t="hint"></p>
+<footer>© 2026 Aurelia Agrivina. All rights reserved.</footer>
+</main>
+<div id="world"><div id="ground"></div><div id="bubble"></div></div>
+<div id="tap"></div>
+<script>
+(function(){
+var T={id:{role:"Guru Bahasa Inggris & Penerjemah",hello:"SELAMAT PAGI, KELAS! ✎",n1:"Profil",n2:"Pengalaman Profesional",n3:"Pendidikan",n4:"Sertifikat",n5:"Keahlian",n6:"Proyek",n7:"Minat",
+hk1t:"Pengajaran Bahasa Inggris & Kurikulum",hk1p:"Desain modul ajar, manajemen kelas, penilaian siswa.",
+hk2t:"Administrasi & Aplikasi Perkantoran",hk2p:"Dokumentasi administrasi, koordinasi acara, Microsoft Office (Word, Excel, PowerPoint).",
+hk3t:"Penerjemahan & Komunikasi Dwibahasa",hk3p:"Penerjemahan Inggris–Indonesia, proofreading, penyuntingan, berbicara.",
+i1t:"Terjemahan & Lokalisasi Komik",i1p:"Menerjemahkan komik digital dan cerita visual antara bahasa Inggris dan Indonesia sebagai hobi, dengan fokus pada dialog yang natural dan nuansa budaya.",
+i2t:"Menulis Kreatif & Sastra",i2p:"Membaca buku fiksi dan edukasi serta menulis esai singkat dan tulisan reflektif untuk terus memperkaya kosakata dan gaya menulis.",
+i3t:"Fotografi & Penyuntingan Foto",i3p:"Melatih komposisi visual dan retouch foto dasar, yang mendukung pembuatan materi visual menarik untuk mengajar dan presentasi.",
+c1t:"TOEFL Prediction · Skor 510",c1d:"Language Center UIN Mahmud Yunus Batusangkar · 2026",
+c2t:"Aplikasi Komputer",c2p:"Lulus · Microsoft Office (Word, Excel, PowerPoint)",c2d:"Laboratorium Komputer UIN Mahmud Yunus Batusangkar · 2022",
+about:"Calon lulusan Pendidikan Bahasa Inggris dengan pengalaman 5 tahun mengajar dan membimbing tahfidz (2020–2025), serta pengalaman magang dan peran organisasi sebagai Administrator, Bendahara, dan Panitia Acara. Terampil dalam membimbing siswa, berkomunikasi dengan jelas, dan mengelola administrasi, dengan sertifikasi kemampuan bahasa Inggris (TOEFL). Bersemangat berkontribusi di bidang pendidikan atau penerjemahan dengan ketelitian, kesabaran, dan profesionalisme.",
+info:"Lahir: 17 Oktober 2003 · Domisili: Batusangkar, Indonesia",contact:"Kontak",
+h1:"Mengajar Bahasa Inggris",h2:"Pembimbingan Siswa (Tahfidz)",h3:"Penyusunan Modul Ajar",h4:"Organisasi Administrasi",h5:"Penerjemahan",
+s1:"Komunikasi Jelas",s2:"Kesabaran",s3:"Ketelitian",s4:"Profesionalisme",
+e1t:"Guru Bahasa Inggris Magang · SMPN 1 Salimpaung",e1d:"09/2025 – 11/2025 · Salimpaung, Indonesia",
+e1a:"Mengajar bahasa Inggris selama magang tiga bulan, mendorong partisipasi dan pemahaman siswa di kelas.",e1b:"Menyusun modul ajar dan alur pembelajaran yang selaras dengan tujuan kurikulum dan kebutuhan siswa.",
+e2t:"Pengajar & Pembimbing Tahfidz",e2p:"Mengajar dan membimbing siswa dalam program tahfidz selama 5 tahun.",
+e3t:"Peran Organisasi",e3p:"Administrator, Bendahara, dan Panitia Acara.",
+p1t:"Segera diperbarui",p1p:"Daftar proyek akan ditambahkan.",
+d1t:"Sarjana Pendidikan Bahasa Inggris · UIN Mahmud Yunus Batusangkar",d1d:"2021 – Calon lulusan (target lulus April 2027)",d1p:"Berfokus pada pedagogi bahasa Inggris, desain kurikulum, dan penerjemahan Inggris–Indonesia.",
+d2t:"MAS Salimpaung",d2d:"2018 – 2021",d3t:"MTsN 3 Tanah Datar",d3d:"2015 – 2018",d4t:"SDN 17 Gunung Pangilun, Padang",d4d:"2009 – 2015",
+hint:"Spasi / ketuk layar bawah untuk melompat · tombol EN untuk bahasa Inggris · latar berganti pagi ke malam · murid berlarian saat istirahat"},
+en:{role:"English Teacher & Translator",hello:"GOOD MORNING, CLASS! ✎",n1:"Profile",n2:"Professional Experience",n3:"Education",n4:"Certificate",n5:"Skill",n6:"Projects",n7:"Interests",
+hk1t:"English Language Teaching & Curriculum",hk1p:"Teaching module design, classroom management, student assessment.",
+hk2t:"Administration & Office Application",hk2p:"Administrative documentation, event coordination, Microsoft Office (Word, Excel, PowerPoint).",
+hk3t:"Translation & Bilingual Communication",hk3p:"English–Indonesian translation, proofreading, editing, speaking.",
+i1t:"Comic Translation & Localization",i1p:"Translating digital comics and visual stories between English and Indonesian as a personal hobby, focusing on natural dialogue and cultural nuance.",
+i2t:"Creative Writing & Literature",i2p:"Reading fiction and educational books alongside writing short essays and reflective pieces to continuously expand vocabulary and writing style.",
+i3t:"Photography & Photo Editing",i3p:"Practicing visual composition and basic photo retouching, which supports creating engaging visual materials for teaching and presentation.",
+c1t:"TOEFL Prediction · Score 510",c1d:"Language Center, UIN Mahmud Yunus Batusangkar · 2026",
+c2t:"Computer Application",c2p:"Passed · Microsoft Office (Word, Excel, PowerPoint)",c2d:"Computer Laboratory, UIN Mahmud Yunus Batusangkar · 2022",
+about:"Upcoming English Education graduate with 5 years of experience teaching and mentoring tahfidz (2020–2025), complemented by internship experience and organizational roles as an Administrator, Treasurer, and Event Committee. Skilled in student mentoring, clear communication, and administrative organization, with certified English proficiency (TOEFL). Eager to contribute to educational or translation roles with accuracy, patience, and professionalism.",
+info:"Born: 17 October 2003 · Based in: Batusangkar, Indonesia",contact:"Contact",
+h1:"English Teaching",h2:"Student Mentoring (Tahfidz)",h3:"Teaching Module Development",h4:"Administrative Organization",h5:"Translation",
+s1:"Clear Communication",s2:"Patience",s3:"Accuracy",s4:"Professionalism",
+e1t:"English Teaching Intern · SMPN 1 Salimpaung",e1d:"09/2025 – 11/2025 · Salimpaung, Indonesia",
+e1a:"Delivered English lessons over a three-month internship, fostering student participation and comprehension in class.",e1b:"Developed teaching modules and structured learning sequences aligned with curriculum goals and student needs.",
+e2t:"Tahfidz Teacher & Mentor",e2p:"Taught and mentored students in tahfidz for 5 years.",
+e3t:"Organizational Roles",e3p:"Administrator, Treasurer, and Event Committee.",
+p1t:"Coming soon",p1p:"Projects will be added.",
+d1t:"Bachelor of Education in English Education · UIN Mahmud Yunus Batusangkar",d1d:"2021 – Upcoming graduate (expected April 2027)",d1p:"Focused on English pedagogy, curriculum design, and English–Indonesian translation.",
+d2t:"MAS Salimpaung",d2d:"2018 – 2021",d3t:"MTsN 3 Tanah Datar",d3d:"2015 – 2018",d4t:"SDN 17 Gunung Pangilun, Padang",d4d:"2009 – 2015",
+hint:"Space / tap the bottom of the screen to jump · EN/ID button switches language · the sky cycles from morning to night · students play at recess"}};
+var lang="id",lb=document.getElementById("lang");
+function apply(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=T[lang][e.dataset.t]});lb.textContent=lang==="id"?"EN":"ID"}
+lb.onclick=function(){lang=lang==="id"?"en":"id";apply()};apply();
+var HEAD=["...hhhhhh...","..hhhhhhhh..",".hhhhhhhhhh.",".hssssssssh.",".hseesseesh.",".hssssssssh.","..ssrssrss.."];
+var HIJ=["...kkkkkk...","..kkkkkkkk..",".kkkkkkkkkk.",".kksssssskk.",".kseesseesk.",".kssssssssk.",".kkssrssrkk."];
+var BODY=["...cccccc...","..cccccccc..",".sccccccccs.","..cccccccc..","...pppppp..."];
+var TBODY=["..kkkkkkkk..",".kkkcgccckk.",".sccccccccs.","..cccccccc..","...pppppp..."];
+var legs={a:["...pp..pp...","..bb....bb.."],b:["....pppp....","....bbbb...."],j:["..pp....pp..",".bb......bb."],i:["...pp..pp...","...bb..bb..."]};
+var W="#ffffff";
+var chars=[
+{s:6,rows:HIJ.concat(TBODY),pal:{k:"#7a5a34",s:"#ffd2b0",e:"#1d1630",c:"#d9bb80",g:"#f4c20d",r:"#ff9aa2",p:"#a9834d",b:"#1d1630"}},
+{s:5,rows:HEAD.concat(BODY),pal:{h:"#2a1f33",s:"#f5c9a0",e:"#1d1630",c:W,r:"#ff9aa2",p:"#8a8a8a",b:"#1d1630"}},
+{s:4,rows:HIJ.concat(BODY),pal:{k:"#ffffff",s:"#ffd2b0",e:"#1d1630",c:W,r:"#ff9aa2",p:"#2f55d4",b:"#1d1630"}},
+{s:3,rows:HEAD.concat(BODY),pal:{h:"#4a2f1f",s:"#ffd2b0",e:"#1d1630",c:W,r:"#ff9aa2",p:"#e03a3a",b:"#1d1630"}}];
+function draw(cv,ch,f,book,mouth){var x=cv.getContext("2d");x.clearRect(0,0,12,14);
+ch.rows.concat(legs[f]).forEach(function(r,y){for(var i=0;i<12;i++){var k=r[i];if(k!=="."){x.fillStyle=ch.pal[k];x.fillRect(i,y,1,1)}}});
+if(book){x.fillStyle="#2563eb";x.fillRect(2,8,8,4);x.fillStyle="#fff";x.fillRect(3,9,3,2);x.fillRect(6,9,3,2);x.fillStyle="#ffd23f";x.fillRect(5,8,2,4)}
+if(mouth){x.fillStyle="#b3365a";x.fillRect(5,6,2,1)}}
+draw(document.getElementById("face"),chars[0],"i");
+var SP={book:{m:["bbbbbbbbb.","bRRRRRRRbw","bRYYYYRRbw","bRRRRRRRbw","bRYYYRRRbw","bRRRRRRRbw","bbbbbbbbbw",".wwwwwwwww"],p:{b:"#1d1630",R:"#2563eb",Y:"#ffd23f",w:"#ffffff"}},
+pencil:{m:["..kkkkkkkkkk","tkYYYYYYYYpp","tkYYYYYYYYpp","..kkkkkkkkkk"],p:{k:"#1d1630",t:"#e8b98a",Y:"#ffd23f",p:"#ff8fa3"}},
+bag:{m:["..bbbbbb..",".bGGGGGGb.","bGGGGGGGGb","bGGGGGGGGb","bGQQQQQQGb","bGQQQQQQGb","bGGGGGGGGb","bGGGGGGGGb","bGGGGGGGGb","bGGGGGGGGb","bbbbbbbbbb"],p:{b:"#1d1630",G:"#e0457b",Q:"#b82d5e"}},
+desk:{m:["bbbbbbbbbbbbbbbb","bWWWWWWWWWWWWWWb","bbbbbbbbbbbbbbbb","..bD........Db..","..bD........Db..","..bD........Db..","..bD........Db..","..bD........Db..","..bD........Db.."],p:{b:"#1d1630",W:"#e0a866",D:"#a8703a"}},
+chair:{m:["bWb.......","bWb.......","bWb.......","bWb.......","bWbbbbbbbb","bWWWWWWWWb","bbbbbbbbbb",".bD....Db.",".bD....Db.",".bD....Db.",".bD....Db."],p:{b:"#1d1630",W:"#60a5fa",D:"#2563eb"}}};
+function mk(n,sc){var d=SP[n],h=d.m.length,w=d.m[0].length,c=document.createElement("canvas");c.width=w;c.height=h;c.style.width=w*sc+"px";c.style.height=h*sc+"px";var x=c.getContext("2d");
+d.m.forEach(function(r,y){for(var i=0;i<w;i++){var k=r[i];if(k!=="."&&d.p[k]){x.fillStyle=d.p[k];x.fillRect(i,y,1,1)}}});return c}
+function put(par,n,sc,st,dur,dl,r0,r1){var c=mk(n,sc);c.className="fl";c.style.cssText+=st;c.style.setProperty("--d",dur+"s");c.style.setProperty("--dl",dl+"s");c.style.setProperty("--r0",r0+"deg");c.style.setProperty("--r1",r1+"deg");par.appendChild(c)}
+var sky=document.getElementById("sky"),bd=document.getElementById("bd");
+[["book",5,"left:3%;top:16%",6,0,-10,8],["pencil",5,"right:4%;top:22%",5,1,-20,10],["bag",5,"right:3%;top:52%",7,.5,-6,6],["desk",5,"left:2%;top:58%",8,1.5,-4,4],["chair",5,"left:8%;top:34%",6.5,2,-8,8],["book",4,"right:9%;top:72%",5.5,.8,12,-8]].forEach(function(a){put(sky,a[0],a[1],a[2],a[3],a[4],a[5],a[6])});
+[["book",4,"left:6%;top:42%",5,0,-10,8],["pencil",4,"right:6%;top:38%",4.5,1,-20,10],["bag",4,"right:12%;top:12%",6,.5,-6,6],["chair",3,"left:14%;top:10%",5.5,.8,-8,8]].forEach(function(a){put(bd,a[0],a[1],a[2],a[3],a[4],a[5],a[6])});
+for(var i=0;i<5;i++){var cl=document.createElement("div");cl.className="cloud";cl.style.top=(6+i*9)+"%";cl.style.animationDuration=(60+i*20)+"s";cl.style.animationDelay="-"+(i*17)+"s";sky.appendChild(cl)}
+var world=document.getElementById("world"),bub=document.getElementById("bubble");
+chars.forEach(function(ch,i){ch.k={x:40+i*90,d:i%2?1:-1,y:0,vy:0,sp:[0,150,120,175][i],mv:1};var c=document.createElement("canvas");c.width=12;c.height=14;c.style.width=12*ch.s+"px";c.style.height=14*ch.s+"px";world.appendChild(c);ch.cv=c});
+var x=20,dir=1,vy=0,y=0,t=0,last=performance.now(),talk=0,hist=[],pp=0,rdir=1;
+var seq=["run","read","run","talk","run","talk","read"],si=0,dur={run:5,read:4,talk:5},st="run",stT=0,spoke=0;
+var L1=["Good morning, class!","Repeat after me!","Let’s speak English!"],L2=["How are you today?","Any questions?","Well done, everyone!"],li=0;
+function say(m,s){bub.textContent=m;bub.style.display="block";talk=s}
+function nxt(){si=(si+1)%seq.length;st=seq[si];stT=0;spoke=0;if(st==="read")say("Let’s read together! 📖",4);if(st==="talk"){say(L1[li%3],2.4)}if(st==="run")say("Recess time! 🏃",2.5);}
+function jump(){if(y===0)vy=330}
+document.addEventListener("keydown",function(e){if(e.code==="Space"){e.preventDefault();jump()}if(e.code==="ArrowLeft")dir=-1;if(e.code==="ArrowRight")dir=1});
+document.getElementById("tap").addEventListener("pointerdown",function(e){jump();dir=e.clientX<x?-1:1});
+function loop(n){var dt=Math.min((n-last)/1000,.05);last=n;var maxX=innerWidth-72-10;t+=dt;stT+=dt;
+if(stT>dur[st])nxt();
+if(st==="talk"&&!spoke&&stT>2.5){spoke=1;say(L2[li%3],2.4);li++}
+if(st==="run"){x+=dir*90*dt;if(x>maxX){x=maxX;dir=-1}if(x<0){x=0;dir=1}}
+if(y>0||vy>0){y+=vy*dt;vy-=900*dt;if(y<=0){y=0;vy=0}}
+var f=y>0?"j":(st==="run"?((Math.floor(t*8)%2)?"a":"b"):"i");
+chars.forEach(function(ch,i){var kx;
+if(i===0){draw(ch.cv,ch,y>0?"j":f,st==="read",st==="talk"&&Math.floor(t*6)%2===0);ch.cv.style.transform="translate("+x+"px,"+(-y)+"px) scaleX("+dir+")";return}
+kx=ch.k;
+if(st==="run"){kx.mv=1;kx.x+=kx.d*kx.sp*dt;if(kx.x>maxX){kx.x=maxX;kx.d=-1}if(kx.x<0){kx.x=0;kx.d=1}if(Math.random()<dt*.5)kx.d*=-1;if(kx.y===0&&kx.vy===0&&Math.random()<dt*.4)kx.vy=300}
+else{var tg=Math.max(0,Math.min(maxX,x-dir*i*26)),df=tg-kx.x;if(Math.abs(df)>4){kx.d=df>0?1:-1;kx.x+=kx.d*150*dt;kx.mv=1}else{kx.mv=0;kx.d=dir}}
+if(kx.y>0||kx.vy>0){kx.y+=kx.vy*dt;kx.vy-=900*dt;if(kx.y<=0){kx.y=0;kx.vy=0}}
+draw(ch.cv,ch,kx.y>0?"j":(kx.mv?((Math.floor(t*8+i)%2)?"a":"b"):"i"),st==="read"&&!kx.mv);
+ch.cv.style.transform="translate("+kx.x+"px,"+(-kx.y)+"px) scaleX("+kx.d+")"});
+if(talk>0){talk-=dt;bub.style.left=Math.max(4,Math.min(x-10,innerWidth-200))+"px";if(talk<=0)bub.style.display="none"}
+requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+setInterval(function(){if(st==="run"&&Math.random()<.3)jump()},2600);
+var KF=[[0,"#8fd0ff","#ffe8b8","#6fbf4a","#8a5a3b"],[.22,"#5db8ff","#dff1ff","#6fbf4a","#8a5a3b"],[.5,"#ff9a62","#ffd68a","#5a9e3f","#7a4f33"],[.68,"#0b1230","#2a1f4d","#2f6a33","#4f3322"],[.88,"#0b1230","#2a1f4d","#2f6a33","#4f3322"],[1,"#8fd0ff","#ffe8b8","#6fbf4a","#8a5a3b"]];
+function hx(c){return[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16)]}
+function mix(a,b,u){var A=hx(a),B=hx(b);return"rgb("+A.map(function(v,i){return Math.round(v+(B[i]-v)*u)}).join(",")+")"}
+var root=document.documentElement,PER=120,t0=performance.now(),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var stars=document.createElement("div"),sun=document.createElement("div"),moon=document.createElement("div");stars.id="stars";sun.id="sun";moon.id="moon";sky.insertBefore(stars,sky.firstChild);sky.appendChild(sun);sky.appendChild(moon);
+function cyc(now){var p=still?.2:(((now-t0)/1000)/PER)%1,k=0;while(p>KF[k+1][0])k++;var u=(p-KF[k][0])/(KF[k+1][0]-KF[k][0]);
+["--s1","--s2","--ground","--dirt"].forEach(function(n,i){root.style.setProperty(n,mix(KF[k][i+1],KF[k+1][i+1],u))});
+var nt=p<.5?0:p<.62?(p-.5)/.12:p<.88?1:(1-p)/.12;stars.style.opacity=nt;sky.style.setProperty("--cop",(.85*(1-nt)).toFixed(2));
+var o=p<.55?sun:moon,q=p<.55?p/.55:(p-.55)/.45;sun.style.display=p<.55?"block":"none";moon.style.display=p<.55?"none":"block";
+o.style.left=(q*(innerWidth-48))+"px";o.style.top=(74-Math.sin(Math.PI*q)*58)+"%";requestAnimationFrame(cyc)}
+requestAnimationFrame(cyc);
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)en.target.querySelectorAll("i").forEach(function(b){b.style.width=b.dataset.w+"%"})})},{threshold:.3});
+io.observe(document.getElementById("skill"));
+})();
+</script>
+</body>
+</html>
